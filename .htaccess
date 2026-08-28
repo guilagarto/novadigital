@@ -1,0 +1,7 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Se a requisição não começar com /public/ dentro da subpasta, redireciona internamente
+    RewriteCond %{REQUEST_URI} !^/novadigital/public/ [NC]
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

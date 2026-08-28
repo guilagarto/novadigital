@@ -1,0 +1,13 @@
+{
+    "name": "yato/novadigital",
+    "description": "Projeto Completo MVC Moderno para Localhost e Hostinger",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\NovaDigital\\": "app/"
+        }
+    },
+    "require": {
+        "phpmailer/phpmailer": "^7.1"
+    }
+}

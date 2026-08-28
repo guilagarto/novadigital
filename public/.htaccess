@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+    Options -Indexes
+    RewriteEngine On
+
+    # 🔥 OBRIGATÓRIO NO XAMPP: Garante que o Apache saiba que estamos em uma subpasta local
+    RewriteBase /novadigital/public/
+
+    # Se a requisição não for para um arquivo ou pasta real, envia para o index.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php [L,QSA]
+</IfModule>
