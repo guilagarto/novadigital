@@ -172,15 +172,15 @@
     <header>
         <div class="nav-container">
             <!-- 🚀 LINKS BLINDADOS: Todos usam o prefixo absoluto $url_base -->
-            <a href="<?= $url_base ?>" class="logo">8ou80<span>.</span></a>
+            <a href="<?= $url_base ?>/" class="logo">8ou80<span>.</span></a>
             <nav>
-                <a href="<?= $url_base ?>">Home</a>
-                <a href="<?= $url_base ?>solucoes">Soluções</a>
-                <a href="<?= $url_base ?>cases">Cases</a>
-                <a href="<?= $url_base ?>blog">Blog</a>
-                <a href="<?= $url_base ?>sobre">Sobre</a>
-                <a href="<?= $url_base ?>contato">Contato</a>
-                <a href="<?= $url_base ?>login" class="btn-painel">Painel &rarr;</a>
+                <a href="<?= $url_base ?>/">Home</a>
+                <a href="<?= $url_base ?>/solucoes">Soluções</a>
+                <a href="<?= $url_base ?>/cases">Cases</a>
+                <a href="<?= $url_base ?>/blog">Blog</a>
+                <a href="<?= $url_base ?>/sobre">Sobre</a>
+                <a href="<?= $url_base ?>/contato">Contato</a>
+                <a href="<?= $url_base ?>/login" class="btn-painel">Painel &rarr;</a>
             </nav>
         </div>
     </header>
@@ -192,9 +192,9 @@
 
     <footer>
         <div class="footer-links">
-            <a href="<?= $url_base ?>politica-de-privacidade">Política de Privacidade</a>
+            <a href="<?= $url_base ?>/politica-de-privacidade">Política de Privacidade</a>
             <span style="color: #4a5568;">|</span>
-            <a href="<?= $url_base ?>termos-de-uso">Termos de Uso</a>
+            <a href="<?= $url_base ?>/termos-de-uso">Termos de Uso</a>
         </div>
         <div class="copyright">
             &copy; <?= date('Y'); ?> <strong style="color: #fff;">8ou80 Soluções Digitais</strong>. Todos os direitos reservados.

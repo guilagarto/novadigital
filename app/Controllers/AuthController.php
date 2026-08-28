@@ -17,7 +17,7 @@ class AuthController extends Controller
         
         // Se já estiver logado, joga direto pra dashboard se tentar entrar na tela de login
         if (isset($_SESSION['user_logged'])) {
-            header("Location: " . URL_BASE . "admin");
+            header("Location: " . URL_BASE . "/admin");
             exit;
         }
 
