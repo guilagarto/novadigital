@@ -29,7 +29,7 @@ class MailService
         $mail->Password   = $config['MAIL_PASS'] ?? '';
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $mail->Port       = (int)($config['MAIL_PORT'] ?? 465);
-        $mail->setFrom($config['MAIL_USER'] ?? '', $config['MAIL_FROM_NAME'] ?? '80u80');
+        $mail->setFrom($config['MAIL_USER'] ?? '', $config['MAIL_FROM_NAME'] ?? '8ou80');
         $mail->isHTML(true);
         $mail->CharSet = 'UTF-8';
 
@@ -71,15 +71,15 @@ class MailService
         try {
             $mail = $this->configurar();
             $mail->addAddress($clienteEmail, $clienteNome);
-            $mail->Subject = "Bem-vindo à 80u80 Soluções Digitais 🚀";
+            $mail->Subject = "Bem-vindo à 8ou80 Soluções Digitais 🚀";
             
             $mail->Body = "
                 <div style='font-family:sans-serif; max-width:600px; margin:0 auto; padding:30px; background:#fff; border:1px solid #e2e8f0; border-radius:8px;'>
                     <div style='text-align:center; margin-bottom:20px;'>
-                        <h2 style='color:#1e3a8a; margin:0;'>80u80<span style='color:#d4af37;'>.</span></h2>
+                        <h2 style='color:#1e3a8a; margin:0;'>8ou80<span style='color:#d4af37;'>.</span></h2>
                     </div>
                     <p>Olá, <strong>" . htmlspecialchars($clienteNome) . "</strong>,</p>
-                    <p>Seja muito bem-vindo à <strong>80u80 Soluções Digitais</strong>! É um grande prazer receber o seu contato.</p>
+                    <p>Seja muito bem-vindo à <strong>8ou80 Soluções Digitais</strong>! É um grande prazer receber o seu contato.</p>
                     <p>Confirmamos o recebimento dos dados do seu projeto com sucesso em nossa central de inteligência. Nosso time de engenharia técnica e BI já iniciou a análise preliminar do escopo da sua mensagem.</p>
                     <p>Nas próximas horas, um dos nossos gestores comerciais entrará em contato diretamente com você via WhatsApp ou e-mail para apresentar um diagnóstico gratuito e personalizado.</p>
                     <div style='background:#f8fafc; padding:15px; border-left:4px solid #d4af37; margin:20px 0; font-size:14px; color:#4a5568;'>
@@ -89,7 +89,7 @@ class MailService
                     <br>
                     <p style='margin:0; font-size:14px; color:#64748b;'>Atenciosamente,</p>
                     <p style='margin:0; font-weight:bold; color:#1e3a8a;'>Diretoria de Relacionamento Comercial</p>
-                    <p style='margin:0; font-size:12px; color:#94a3b8;'>80u80 Soluções Digitais - Ecossistemas de Alta Performance</p>
+                    <p style='margin:0; font-size:12px; color:#94a3b8;'>8ou80 Soluções Digitais - Ecossistemas de Alta Performance</p>
                 </div>";
                 
             $mail->send();

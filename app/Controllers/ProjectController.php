@@ -36,7 +36,7 @@ class ProjectController extends Controller
             $dados['metricas_filtradas'] = $this->adminService->getMetricasPorProjeto($projetoFiltradoId);
         }
 
-        $dados['title'] = 'Gerenciamento de Projetos e Contratos | 80u80';
+        $dados['title'] = 'Gerenciamento de Projetos e Contratos | 8ou80';
         $this->view('Admin/projetos', $dados, 'admin');
     }
         /**
@@ -46,7 +46,7 @@ class ProjectController extends Controller
     {
         AuthMiddleware::handle();
 
-        $dados['title'] = 'Cadastrar Novo Contrato | 80u80';
+        $dados['title'] = 'Cadastrar Novo Contrato | 8ou80';
         $this->view('Admin/criar_projeto', $dados, 'admin');
     }
 

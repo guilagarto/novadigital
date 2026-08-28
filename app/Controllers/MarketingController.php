@@ -19,7 +19,7 @@ class MarketingController extends Controller
      */
     public function index(): void
     {
-        $this->view('Public/home', ['title' => '80u80 | Soluções Digitais Modernas'], 'main');
+        $this->view('Public/home', ['title' => '8ou80 | Soluções Digitais Modernas'], 'main');
     }
 
     /**
@@ -27,7 +27,7 @@ class MarketingController extends Controller
      */
     public function solucoes(): void
     {
-        $this->view('Public/solucoes', ['title' => 'Nossas Soluções | 80u80'], 'main');
+        $this->view('Public/solucoes', ['title' => 'Nossas Soluções | 8ou80'], 'main');
     }
 
     /**
@@ -35,7 +35,7 @@ class MarketingController extends Controller
      */
     public function cases(): void
     {
-        $this->view('Public/cases', ['title' => 'Casos de Sucesso | 80u80'], 'main');
+        $this->view('Public/cases', ['title' => 'Casos de Sucesso | 8ou80'], 'main');
     }
 
     /**
@@ -44,7 +44,7 @@ class MarketingController extends Controller
     public function blog(): void
     {
         $dados['posts'] = $this->adminService->getBlogPosts();
-        $dados['title'] = 'Blog Oficial | 80u80';
+        $dados['title'] = 'Blog Oficial | 8ou80';
         $this->view('Public/blog', $dados, 'main');
     }
 
@@ -53,7 +53,7 @@ class MarketingController extends Controller
      */
     public function artigo(): void
     {
-        $dados['title'] = 'Artigo Técnico | 80u80';
+        $dados['title'] = 'Artigo Técnico | 8ou80';
         $this->view('Public/post', $dados, 'main');
     }
 
@@ -62,7 +62,7 @@ class MarketingController extends Controller
      */
     public function sobre(): void
     {
-        $this->view('Public/sobre', ['title' => 'Sobre a Empresa | 80u80'], 'main');
+        $this->view('Public/sobre', ['title' => 'Sobre a Empresa | 8ou80'], 'main');
     }
 
     /**
@@ -70,7 +70,7 @@ class MarketingController extends Controller
      */
     public function contato(): void
     {
-        $this->view('Public/contato', ['title' => 'Fale Conosco | 80u80'], 'main');
+        $this->view('Public/contato', ['title' => 'Fale Conosco | 8ou80'], 'main');
     }
 
     /**
@@ -119,7 +119,7 @@ class MarketingController extends Controller
      */
     public function politicaPrivacidade(): void
     {
-        $this->view('Public/politica', ['title' => 'Política de Privacidade | 80u80'], 'main');
+        $this->view('Public/politica', ['title' => 'Política de Privacidade | 8ou80'], 'main');
     }
 
     /**
@@ -127,6 +127,6 @@ class MarketingController extends Controller
      */
     public function termosUso(): void
     {
-        $this->view('Public/termos', ['title' => 'Termos de Uso | 80u80'], 'main');
+        $this->view('Public/termos', ['title' => 'Termos de Uso | 8ou80'], 'main');
     }
 }

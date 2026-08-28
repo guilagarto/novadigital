@@ -20,7 +20,7 @@ class MetricController extends Controller
         AuthMiddleware::handle();
 
         $dados['metricas'] = $this->adminService->getMetricasOperacionais();
-        $dados['title'] = 'Métricas Operacionais | 80u80';
+        $dados['title'] = 'Métricas Operacionais | 8ou80';
 
         $this->view('Admin/metricas', $dados, 'admin');
     }

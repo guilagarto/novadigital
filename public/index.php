@@ -30,11 +30,11 @@ if ($isLocal) {
     define('DB_USER',  $config['LOCAL_DB_USER'] ?? 'root');
     define('DB_PASS',  $config['LOCAL_DB_PASS'] ?? '');
 } else {
-    define('URL_BASE', $config['PROD_URL'] ?? '');
+    define('URL_BASE', $config['PROD_URL'] ?? 'https://8ou80.com');
     define('DB_HOST',  $config['PROD_DB_HOST'] ?? 'localhost');
-    define('DB_NAME',  $config['PROD_DB_NAME'] ?? '');
-    define('DB_USER',  $config['PROD_DB_USER'] ?? '');
-    define('DB_PASS',  $config['PROD_DB_PASS'] ?? '');
+    define('DB_NAME',  $config['PROD_DB_NAME'] ?? 'u738627255_marketing');
+    define('DB_USER',  $config['PROD_DB_USER'] ?? 'u738627255_yato_marketing');
+    define('DB_PASS',  $config['PROD_DB_PASS'] ?? 'iGui2026@');
 }
 
 // No final do seu public/index.php, adicione:

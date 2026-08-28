@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($title ?? 'Painel Admin | 80u80'); ?></title>
+    <title><?= htmlspecialchars($title ?? 'Painel Admin | 8ou80'); ?></title>
     <style>
         :root {
             --admin-topo: #0f172a;
@@ -44,7 +44,7 @@
 
     <!-- Menu Lateral Privado -->
     <aside class="sidebar">
-        <div class="sidebar-brand">80u80<span>.</span>Admin</div>
+        <div class="sidebar-brand">8ou80<span>.</span>Admin</div>
         <ul class="sidebar-menu">
             <li><a href="<?= $url_base ?>admin" class="active">📊 Dashboard</a></li>
             <li><a href="<?= $url_base ?>admin/projetos">📁 Gerir Projetos</a></li>

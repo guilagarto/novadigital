@@ -2,7 +2,7 @@
     <a href="<?= $url_base ?>blog" style="color: var(--cinza-texto); text-decoration: none; font-size: 14px; font-weight: 500;">&larr; Voltar para o Blog</a>
     
     <h1 style="color: var(--azul-metalico); margin: 20px 0 10px 0; font-size: 32px; line-height: 1.3;">A Importância da Arquitetura MVC na Performance de Aplicações Web</h1>
-    <span style="font-size: 13px; color: #94a3b8; display: block; margin-bottom: 30px;">Publicado em 27 de Agosto de 2026 | Por Equipe 80u80</span>
+    <span style="font-size: 13px; color: #94a3b8; display: block; margin-bottom: 30px;">Publicado em 27 de Agosto de 2026 | Por Equipe 8ou80</span>
     
     <div style="color: var(--preto); font-size: 16px; line-height: 1.8; text-align: justify; display: flex; flex-direction: column; gap: 20px;">
         <p>Desenvolver sistemas utilizando o padrão arquitetural MVC (Model-View-Controller) vai muito além da simples organização de pastas. Trata-se de uma estratégia de engenharia essencial para garantir a escalabilidade e o isolamento de escopo do ecossistema de software.</p>

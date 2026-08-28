@@ -21,7 +21,7 @@ class AuthController extends Controller
             exit;
         }
 
-        $this->view('Public/login', ['title' => 'Acesso ao Painel | 80u80'], 'main');
+        $this->view('Public/login', ['title' => 'Acesso ao Painel | 8ou80'], 'main');
     }
 
     /**

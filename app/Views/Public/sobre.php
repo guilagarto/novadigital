@@ -1,11 +1,11 @@
 <div style="max-width: 800px; margin: 0 auto;">
     <div style="margin-bottom: 40px; text-align: center;">
         <h1 style="font-size: 32px; color: var(--azul-metalico); margin-bottom: 10px;">Quem Somos</h1>
-        <p style="color: var(--cinza-texto); font-size: 16px;">Conheça a engenharia e os pilares por trás da 80u80 Soluções Digitais.</p>
+        <p style="color: var(--cinza-texto); font-size: 16px;">Conheça a engenharia e os pilares por trás da 8ou80 Soluções Digitais.</p>
     </div>
 
     <div style="background: #fff; padding: 40px; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 6px rgba(0,0,0,0.02); margin-bottom: 30px;">
-        <h3 style="color: var(--azul-metalico); margin-bottom: 15px;">O Manifesto 80u80</h3>
+        <h3 style="color: var(--azul-metalico); margin-bottom: 15px;">O Manifesto 8ou80</h3>
         <p style="color: var(--cinza-texto); font-size: 15px; margin-bottom: 15px; text-align: justify;">
             Nascemos com o propósito de eliminar a complexidade desnecessária do desenvolvimento corporativo. Acreditamos que plataformas robustas devem ser ágeis, seguras e transparentes. Nosso foco é construir códigos limpos em arquitetura MVC nativa que gerem impacto real direto nos resultados dos nossos clientes.
         </p>

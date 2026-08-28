@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($title ?? '80u80 | Nova Digital'); ?></title>
+    <title><?= htmlspecialchars($title ?? '8ou80 | Nova Digital'); ?></title>
     
     <style>
         :root {
@@ -172,7 +172,7 @@
     <header>
         <div class="nav-container">
             <!-- 🚀 LINKS BLINDADOS: Todos usam o prefixo absoluto $url_base -->
-            <a href="<?= $url_base ?>" class="logo">80u80<span>.</span></a>
+            <a href="<?= $url_base ?>" class="logo">8ou80<span>.</span></a>
             <nav>
                 <a href="<?= $url_base ?>">Home</a>
                 <a href="<?= $url_base ?>solucoes">Soluções</a>
@@ -197,7 +197,7 @@
             <a href="<?= $url_base ?>termos-de-uso">Termos de Uso</a>
         </div>
         <div class="copyright">
-            &copy; <?= date('Y'); ?> <strong style="color: #fff;">80u80 Soluções Digitais</strong>. Todos os direitos reservados.
+            &copy; <?= date('Y'); ?> <strong style="color: #fff;">8ou80 Soluções Digitais</strong>. Todos os direitos reservados.
         </div>
     </footer>
 

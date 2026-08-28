@@ -27,7 +27,7 @@ class AdminController extends Controller
         $estatisticas = $this->adminService->getDashboardStats();
 
         // Adiciona um título dinâmico ao escopo
-        $estatisticas['title'] = 'Visão Geral do Painel | 80u80';
+        $estatisticas['title'] = 'Visão Geral do Painel | 8ou80';
 
         // Renderiza passando a view correspondente, o array de dados e chamando o layout privado 'admin'
         $this->view('Admin/dashboard', $estatisticas, 'admin');
